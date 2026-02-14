@@ -1,0 +1,193 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: #f3f3f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 900px;
+  height: 550px;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* LEFT SIDE */
+
+.left {
+  width: 50%;
+  background: #3f4db8;
+  color: white;
+  padding: 40px;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.logo {
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  width: 200px;
+  height: 49px;
+  color: #3f4db8;
+  padding: 5px 10px;
+  border-radius: 8px;
+}
+
+.illustration {
+  text-align: center;
+  margin-bottom: 1px;
+}
+
+.illustration img {
+  position: relative;
+  z-index: 2;
+  width: 200px;
+  height: 200px;
+  margin-top: 26px;
+}
+.welcome {
+  position: relative;
+  z-index: 3;
+  margin-bottom: 55px;
+}
+.illustration h2 {
+  margin-bottom: 10px;
+}
+
+.illustration p {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.dots {
+  text-align: center;
+  margin-bottom: 125px;
+}
+
+.dots span {
+  width: 10px;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.5);
+  display: inline-block;
+  border-radius: 50%;
+  margin: 0 5px;
+}
+
+.dots .active {
+  background: white;
+}
+
+/* RIGHT SIDE */
+
+.right {
+  position: relative;
+  z-index: 1;
+  width: 50%;
+  padding: 60px 50px;
+}
+
+.right h2 {
+  margin-bottom: 30px;
+}
+
+.input-box {
+  margin-bottom: 15px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+.forgot {
+  font-size: 12px;
+  display: block;
+  text-align: right;
+  margin-bottom: 20px;
+  color: #3f4db8;
+  text-decoration: none;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #3f4db8;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.divider {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #888;
+}
+
+.social {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.social button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  padding: 10px;
+  border-radius: 25px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+  color: #3949ab;
+}
+
+.register-text {
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #828282;
+}
+
+.register-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 25px;
+  border: 1px solid #3f4db8;
+  background: white;
+  color: #3f4db8;
+  cursor: pointer;
+}
+.torustwo {
+  position: relative;
+  z-index: 0;
+  width: 212px;
+  height: 205px;
+  top: 885px;
+  left: 1226px;
+}
